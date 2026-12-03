@@ -37,7 +37,7 @@ jobs:
     needs: lint # Запускаем тесты только если линтер прошел (экономим время)
     strategy:
       matrix:
-        python-version: ["3.11", "3.12"]
+        python-version: ["3.12"]
     steps:
       - uses: actions/checkout@v4
 
